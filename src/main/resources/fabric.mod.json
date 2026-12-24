@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "id": "terrainplace",
+  "version": "1.0.1",
+  "name": "Terrain Place",
+  "description": "Adds /placeterrain, which places structures onto the world's real terrain.",
+  "authors": ["CaptainHaddock2016"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": { "main": ["com.example.terrainplace.TerrainPlaceMod"] },
+  "mixins": ["terrainplace.mixins.json"],
+  "depends": { "fabricloader": ">=0.19.5", "minecraft": "~26.3", "java": ">=25", "fabric-api": "*" }
+}

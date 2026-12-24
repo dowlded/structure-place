@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "com.example.terrainplace.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": ["GeneratorHeightMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
